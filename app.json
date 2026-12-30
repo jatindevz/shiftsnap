@@ -1,0 +1,73 @@
+{
+  "expo": {
+    "name": "ShiftSnap",
+    "slug": "shiftsnap-planner",
+    "scheme": "shiftsnap",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "app.shiftsnap.planner",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        }
+      }
+    },
+    "android": {
+      "package": "app.shiftsnap.planner",
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "backgroundColor": "#5143CF",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-sqlite",
+      "expo-secure-store",
+      "expo-sharing",
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Add a shift you select to your calendar."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Photograph a roster for on-device recognition.",
+          "photosPermission": "Select a roster screenshot to read on this device.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "backgroundColor": "#F7F7FB",
+          "imageWidth": 94
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification.png",
+          "color": "#5344D7",
+          "defaultChannel": "shifts"
+        }
+      ],
+      "./scripts/localhost.cjs"
+    ]
+  }
+}

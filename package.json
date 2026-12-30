@@ -1,0 +1,78 @@
+{
+  "name": "shiftsnap",
+  "description": "Private roster and commute planner",
+  "license": "0BSD",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@expo-google-fonts/dm-sans": "^0.4.2",
+    "@expo/metro-runtime": "~57.0.19",
+    "@supabase/supabase-js": "2.121.0",
+    "expo": "~57.0.34",
+    "expo-calendar": "~57.0.7",
+    "expo-clipboard": "~57.0.2",
+    "expo-constants": "~57.0.25",
+    "expo-document-picker": "~57.0.3",
+    "expo-file-system": "~57.0.7",
+    "expo-font": "~57.0.4",
+    "expo-haptics": "~57.0.3",
+    "expo-image-picker": "~57.0.22",
+    "expo-linear-gradient": "~57.0.2",
+    "expo-notifications": "~57.0.26",
+    "expo-secure-store": "~57.0.4",
+    "expo-sharing": "~57.0.27",
+    "expo-splash-screen": "~57.0.12",
+    "expo-sqlite": "~57.0.7",
+    "expo-status-bar": "~57.0.1",
+    "expo-system-ui": "~57.0.4",
+    "fast-xml-parser": "^5.12.2",
+    "fflate": "^0.8.4",
+    "lucide-react-native": "^1.97.0",
+    "papaparse": "^5.7.2",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-native": "0.86.3",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-svg": "15.15.4",
+    "react-native-url-polyfill": "^4.0.0",
+    "react-native-web": "^0.21.2",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/node": "^26.6.12",
+    "@types/papaparse": "^5.5.3",
+    "@types/react": "~19.2.2",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.18",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "test:ui": "node tests/ui.mjs",
+    "test:local": "node --env-file=.env.local tests/db.mjs",
+    "db:start": "bash scripts/local.sh",
+    "build:web": "expo export --platform web",
+    "apk": "bash scripts/build.sh",
+    "test:validation": "node tests/validation.mjs",
+    "test:android": "python3 tests/android.py",
+    "test:partners": "node tests/partners.mjs",
+    "build:portfolio": "EXPO_NO_DOTENV=1 EXPO_PUBLIC_LOCAL_KEY= EXPO_PUBLIC_PORTFOLIO=1 expo export --platform web --output-dir web-build"
+  },
+  "private": true,
+  "overrides": {
+    "@expo/fingerprint": {
+      "minimatch": "11.0.31"
+    },
+    "react-native-svg": {
+      "css-select": "7.0.0"
+    }
+  }
+}

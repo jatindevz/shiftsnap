@@ -1,0 +1,1 @@
+{"platforms":["android","apple"],"android":{"modules":["app.shiftsnap.reader.RosterReaderModule"]},"apple":{"modules":["RosterReaderModule"]}}
